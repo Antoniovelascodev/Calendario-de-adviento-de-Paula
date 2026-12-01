@@ -1,0 +1,6 @@
+Pon aquí vuestras fotos con estos nombres:
+dia01.jpg, dia02.jpg, ... dia24.jpg
+
+- Si usas .png o .webp, cambia la extensión en dias.js.
+- Si un día no tiene foto, se muestra solo el mensaje (no pasa nada).
+- Consejo: redúcelas a ~1500 px de ancho para que carguen rápido en el móvil.

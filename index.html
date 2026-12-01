@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Calendario de Adviento</title>
+  <meta name="theme-color" content="#0b1a2e">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="nieve" aria-hidden="true"></canvas>
+
+  <div class="guirnalda" aria-hidden="true"></div>
+
+  <header class="cabecera">
+    <p class="pre">Un regalo cada día hasta Navidad</p>
+    <h1>El Adviento de <span id="nombre">Paula</span></h1>
+    <p class="cuenta" id="cuenta"></p>
+  </header>
+
+  <main>
+    <section class="calendario" id="calendario" aria-label="Casillas del calendario"></section>
+  </main>
+
+  <footer class="pie">
+    <p>Hecho con mucho cariño, solo para ti ♥</p>
+  </footer>
+
+  <!-- Ventana del mensaje -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" hidden>
+    <div class="modal-fondo" data-cerrar></div>
+    <article class="carta">
+      <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+      <figure class="carta-foto" id="carta-foto">
+        <img id="carta-img" alt="">
+      </figure>
+      <figure class="carta-foto" id="carta-video-caja" hidden>
+        <video id="carta-video" controls playsinline preload="metadata"></video>
+      </figure>
+      <div class="carta-texto">
+        <p class="carta-dia" id="carta-dia"></p>
+        <h2 id="modal-titulo"></h2>
+        <p class="carta-mensaje" id="carta-mensaje"></p>
+        <p class="carta-firma" id="carta-firma"></p>
+      </div>
+    </article>
+  </div>
+
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+  <script src="dias.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
