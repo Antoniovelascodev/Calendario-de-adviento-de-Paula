@@ -33,7 +33,7 @@ const CONFIG = {
 };
 
 const DIAS = [
-  { dia: 1,  tema: "navidad", titulo: "Empieza la cuenta atrás",
+  { dia: 1,  tema: "magia", titulo: "Empieza la cuenta atrás",
     mensaje: "No sabes la pechá de currar que me he pegado para hacer esto, encima que pensaba que no me daba tiempo, pero bueno, quería hacerte algo bonito por Navidad y no creo que haya algo más yo que hacerte una página web y poner tantas tonterías que sé que te gustarán jajjaja. Solo puedes abrir las del día, creo que sabes cómo funciona un calendario de estos, pero a este le falta el chocolate la verdad. Te quiero muchoooooo <3",
     foto: "fotos/dia01.jpg" },
 
@@ -41,11 +41,11 @@ const DIAS = [
     mensaje: "Este es el segundo diiiiiia, hay fotos graciosas la verdad, quiero ver tu cara reaccionando a las demás jajajaj. Ten buen día cari, espero que no te olvides de abrir todos los días ejem",
     foto: "fotos/dia02.jpg" },
 
-  { dia: 3,  tema: "polar", titulo: "Quedan 22 días",
+  { dia: 3,  tema: "magia", titulo: "Quedan 22 días",
     mensaje: "Hoooola, hoy estamos a día 3, quedan 22 días pa Navidad y todavía no tengo ni tu regalo ni el de nadie. Tengo la cabeza loca y necesito ir al Miramar a por cositas, ya te obligaré a que vengas conmigo jajajajajaj",
     foto: "fotos/dia03.jpg" },
 
-  { dia: 4,  tema: "acogedor", titulo: "¡Es viernes!",
+  { dia: 4,  tema: "magia", titulo: "¡Es viernes!",
     mensaje: "Aquí no hay mucho texto cari jajajaj, creo que nos veremos ¿no? Es viernessssss",
     foto: "fotos/dia04.jpg" },
 
@@ -53,11 +53,11 @@ const DIAS = [
     mensaje: "Hola, por si lo has abierto, aunque no creo siendo sábado y si estamos juntos, no sé yo... con la cabeza que tenemos jajajjaja",
     foto: "fotos/dia05.jpg" },
 
-  { dia: 6,  tema: "navidad", titulo: "Domingo",
+  { dia: 6,  tema: "magia", titulo: "Domingo",
     mensaje: "Lo mismo que ayer",
     foto: "fotos/dia06.jpg" },
 
-  { dia: 7,  tema: "polar", titulo: "Lunes",
+  { dia: 7,  tema: "magia", titulo: "Lunes",
     mensaje: "Lo mismo que mañana",
     foto: "fotos/dia07.jpg" },
 
@@ -65,47 +65,47 @@ const DIAS = [
     mensaje: "8 de 8 abiertos? No te lo creees ni tuuuuu jajajaja. Te quiero",
     foto: null },
 
-  { dia: 9,  tema: "acogedor", titulo: "Vale por…",
+  { dia: 9,  tema: "magia", titulo: "Vale por…",
     mensaje: "Vale por una peli elegida por ti, sin quejas, sin móvil y con palomitas. Prometido.",
-    foto: "fotos/dia09.jpg" },
+    foto: null },
 
-  { dia: 10, tema: "navidad", titulo: "Tres cosas",
-    mensaje: "Tres cosas que me encantan de ti: cómo te ríes de tus propios chistes, lo cabezota que eres y lo bonito que miras las cosas.",
+  { dia: 10, tema: "magia", titulo: "Tres cosas",
+    mensaje: "Tres cosas con las que me haces reír: \"Justo lo había pensao\", \"Sí, sí, sí\", \"oooooyeee\"",
     foto: "fotos/dia10.jpg" },
 
   { dia: 11, tema: "magia", titulo: "Un recuerdo",
-    mensaje: "Mira esta foto. Yo me acuerdo de exactamente lo que estábamos hablando justo antes. ¿Y tú?",
+    mensaje: "Pre hamburguesita",
     foto: "fotos/dia11.jpg" },
 
-  { dia: 12, tema: "polar", titulo: "Mitad del camino",
-    mensaje: "¡Ya vamos por la mitad! Doce días más y es Navidad. Contigo hasta esperar es bonito.",
+  { dia: 12, tema: "magia", titulo: "Mitad del camino",
+    mensaje: "Doce días más y es Navidaaaad.",
     foto: "fotos/dia12.jpg" },
 
-  { dia: 13, tema: "acogedor", titulo: "Vale por…",
-    mensaje: "Vale por un masaje de 20 minutos (con cronómetro, que te conozco).",
+  { dia: 13, tema: "magia", titulo: "Vale por…",
+    mensaje: "Vale por un masajee :)",
     foto: "fotos/dia13.jpg" },
 
-  { dia: 14, tema: "magia", titulo: "Lo que quiero contigo",
-    mensaje: "Quiero muchos más diciembres así. Viajes, domingos tontos, cenas que se nos queman. Todo contigo.",
+  { dia: 14, tema: "magia", titulo: "Es nuestra primera Navidad",
+    mensaje: "",
     foto: "fotos/dia14.jpg" },
 
-  { dia: 15, tema: "navidad", titulo: "Una pregunta",
+  { dia: 15, tema: "magia", titulo: "Una pregunta",
     mensaje: "Si pudiéramos irnos mañana a cualquier sitio del mundo, ¿dónde sería? Respóndeme hoy, que lo apunto 📝",
     foto: "fotos/dia15.jpg" },
 
-  { dia: 16, tema: "polar", titulo: "Cosas pequeñas",
+  { dia: 16, tema: "magia", titulo: "Cosas pequeñas",
     mensaje: "Lo que más me gusta no son los planes grandes. Es cuando me mandas un audio random o me guardas el último trozo de algo.",
     foto: "fotos/dia16.jpg" },
 
   { dia: 17, tema: "magia", titulo: "Vale por…",
     mensaje: "Vale por una cita de las de antes: me arreglo, te recojo y te llevo a cenar.",
-    foto: "fotos/dia17.jpg" },
+    foto: null },
 
-  { dia: 18, tema: "acogedor", titulo: "Orgulloso",
+  { dia: 18, tema: "magia", titulo: "Orgulloso",
     mensaje: "Estoy muy orgulloso de ti. De todo lo que has hecho este año y de cómo lo has hecho.",
-    foto: "fotos/dia18.jpg" },
+    foto: null },
 
-  { dia: 19, tema: "polar", titulo: "Nuestra foto",
+  { dia: 19, tema: "magia", titulo: "Nuestra foto",
     mensaje: "De todas las fotos que tenemos, esta es de las que más me gustan. Salimos tal cual somos.",
     foto: "fotos/dia19.jpg" },
 
@@ -113,19 +113,19 @@ const DIAS = [
     mensaje: "Hoy toca manta, chocolate caliente y una peli navideña. Yo pongo el chocolate.",
     foto: "fotos/dia20.jpg" },
 
-  { dia: 21, tema: "navidad", titulo: "La noche más larga",
+  { dia: 21, tema: "magia", titulo: "La noche más larga",
     mensaje: "Hoy es la noche más larga del año. Mejor, así tengo más tiempo para estar contigo.",
     foto: "fotos/dia21.jpg" },
 
-  { dia: 22, tema: "polar", titulo: "Vale por…",
+  { dia: 22, tema: "magia", titulo: "Vale por…",
     mensaje: "Vale por un 'tienes razón' sin discutir. Úsalo con cabeza, que solo hay uno 😂",
     foto: "fotos/dia22.jpg" },
 
-  { dia: 23, tema: "acogedor", titulo: "Casi, casi",
+  { dia: 23, tema: "magia", titulo: "Casi, casi",
     mensaje: "Mañana es Nochebuena. Gracias por hacer que este diciembre haya sido tan especial.",
     foto: "fotos/dia23.jpg" },
 
-  { dia: 24, tema: "navidad", titulo: "Feliz Navidad, mi amor",
+  { dia: 24, tema: "magia", titulo: "Feliz Navidad, mi amor",
     mensaje: "Llegamos al último día. Te quiero muchísimo, Paula. Mi regalo favorito de este año (y de todos) eres tú. ¡Feliz Navidad! 🎄",
     foto: "fotos/dia24.jpg" },
 ];
