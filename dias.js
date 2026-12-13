@@ -86,32 +86,32 @@ const DIAS = [
     foto: "fotos/dia13.jpg" },
 
   { dia: 14, tema: "magia", titulo: "Es nuestra primera Navidad",
-    mensaje: "",
+    mensaje: "He pasado un finde bonito contigo, me ha gustado mucho hablar muchas cosasssssss te quiero mucho cari y es nuestra primera navidad juntos :), en esta foto sales preciosa",
     foto: "fotos/dia14.jpg" },
 
-  { dia: 15, tema: "magia", titulo: "Una pregunta",
-    mensaje: "Si pudiéramos irnos mañana a cualquier sitio del mundo, ¿dónde sería? Respóndeme hoy, que lo apunto 📝",
+  { dia: 15, tema: "magia", titulo: "Tienes ganas?",
+    mensaje: "Prontito nos vamos a sierra nevadaaaaaaa",
     foto: "fotos/dia15.jpg" },
 
-  { dia: 16, tema: "magia", titulo: "Cosas pequeñas",
-    mensaje: "Lo que más me gusta no son los planes grandes. Es cuando me mandas un audio random o me guardas el último trozo de algo.",
+  { dia: 16, tema: "magia", titulo: "A ver si nos echamos fotitos",
+    mensaje: "Otro vale pero este por hacernos muchas fotitos, una con la sudadera navideña puede estar muy guaaaay",
     foto: "fotos/dia16.jpg" },
 
-  { dia: 17, tema: "magia", titulo: "Vale por…",
-    mensaje: "Vale por una cita de las de antes: me arreglo, te recojo y te llevo a cenar.",
+  { dia: 17, tema: "magia", titulo: "17/17",
+    mensaje: "17/17 abriendolo y mandandome videos jeje te quieroo",
     foto: null },
 
-  { dia: 18, tema: "magia", titulo: "Orgulloso",
-    mensaje: "Estoy muy orgulloso de ti. De todo lo que has hecho este año y de cómo lo has hecho.",
+  { dia: 18, tema: "magia", titulo: "Nos vemos??",
+    mensaje: "nose si nos vemoooos pero gueno, no tengo casi mas fotos, espero poder poner una antes jajajajjaja",
     foto: null },
 
-  { dia: 19, tema: "magia", titulo: "Nuestra foto",
-    mensaje: "De todas las fotos que tenemos, esta es de las que más me gustan. Salimos tal cual somos.",
+  { dia: 19, tema: "magia", titulo: "Mi foto fav",
+    mensaje: "De todas las fotos que tenemos, esta es muy bonita y la del espejo tambien.",
+    foto: "fotos/dia16.jpg" },
+
+  { dia: 20, tema: "magia", titulo: "Si lo abres estando conmigo te debo uno de estos",
+    mensaje: "Se que son tus fav pero solo si estas conmigo y lo has abierto ajajjajaja si lo abres en tu casa no vale :)",
     foto: "fotos/dia19.jpg" },
-
-  { dia: 20, tema: "magia", titulo: "Chocolate caliente",
-    mensaje: "Hoy toca manta, chocolate caliente y una peli navideña. Yo pongo el chocolate.",
-    foto: "fotos/dia20.jpg" },
 
   { dia: 21, tema: "magia", titulo: "La noche más larga",
     mensaje: "Hoy es la noche más larga del año. Mejor, así tengo más tiempo para estar contigo.",
