@@ -113,9 +113,9 @@ const DIAS = [
     mensaje: "Se que son tus fav pero solo si estas conmigo y lo has abierto ajajjajaja si lo abres en tu casa no vale :)",
     foto: "fotos/dia19.jpg" },
 
-  { dia: 21, tema: "magia", titulo: "La noche más larga",
-    mensaje: "Hoy es la noche más larga del año. Mejor, así tengo más tiempo para estar contigo.",
-    foto: "fotos/dia21.jpg" },
+  { dia: 21, tema: "Sierra Nevada", titulo: "Nos vamooooooos en nada",
+    mensaje: "No me canso de decirlo que de vd tengo muchas ganas de ir contigo, va a ser un viaje muy bonito aunque nos matemos jajaja ",
+    foto: "fotos/sn.jpg" },
 
   { dia: 22, tema: "magia", titulo: "Vale por…",
     mensaje: "Vale por un 'tienes razón' sin discutir. Úsalo con cabeza, que solo hay uno 😂",
