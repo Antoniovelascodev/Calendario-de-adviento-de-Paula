@@ -117,15 +117,15 @@ const DIAS = [
     mensaje: "No me canso de decirlo que de vd tengo muchas ganas de ir contigo, va a ser un viaje muy bonito aunque nos matemos jajaja ",
     foto: "fotos/sn.jpg" },
 
-  { dia: 22, tema: "magia", titulo: "Vale por…",
-    mensaje: "Vale por un 'tienes razón' sin discutir. Úsalo con cabeza, que solo hay uno 😂",
-    foto: "fotos/dia22.jpg" },
+  { dia: 22, tema: "magia", titulo: "La vd que me he enganchao ",
+    mensaje: "Vale por un capítulo de la serie del barco esa esta to chula la vd ",
+    foto: "fotos/barco.jpg" },
 
-  { dia: 23, tema: "magia", titulo: "Casi, casi",
-    mensaje: "Mañana es Nochebuena. Gracias por hacer que este diciembre haya sido tan especial.",
+  { dia: 23, tema: "magia", titulo: "MAÑANA NOS VEMOSS",
+    mensaje: "Mañana es Nochebuena y vamos a estar todos juntos, no tengo foto aqui porque me gustaría poner una después tuya y mia y no tengo ninuna más :(",
     foto: "fotos/dia23.jpg" },
 
-  { dia: 24, tema: "magia", titulo: "Feliz Navidad, mi amor",
-    mensaje: "Llegamos al último día. Te quiero muchísimo, Paula. Mi regalo favorito de este año (y de todos) eres tú. ¡Feliz Navidad! 🎄",
+  { dia: 24, tema: "magia", titulo: "Feliz Navidad, mi niña",
+    mensaje: "Te quuiero muchísimo cari, me encatnas, me lo paso genial contigo, me rio, me siento como si fuese un niño y siento que contigo puedo ser yo, me entiendes, me respetas, me quieres, me das miles de masajitos incluso cuando duermo para el otro lado, te quiero muchísimo cari, es nuestra primera de muchas navidades juntos te quiero mucho <3 ",
     foto: "fotos/dia24.jpg" },
 ];
